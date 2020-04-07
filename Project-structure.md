@@ -1,10 +1,10 @@
 The project structure:
 
-- **config**: 
+- **config**: content all files config ti need the project
 - **controller**: 
-- **lib**: 
+- **lib**: hapi plugins and other utilities
 - **models**: 
-- **public**: 
+- **public**: sample view files
 - **views**: content all views to render (Handlebars)
-- **index.js**: 
+- **index.js**: create a server hapi
 - **routes**: declare all routes to the project.
